@@ -5,30 +5,13 @@ the Maven Central repository.
 ## Maven
 The Google OAuth Client Library for Java is in the central Maven repository. The Maven 
 `groupId` for all artifacts for this library is `com.google.oauth-client`. 
+Add the individual dependencies you need to the `dependencies` section of your `pom.xml`:
 
-To ensure all dependency versions work together and to avoid having to manually choose and 
-specify versions for each dependency, we recommend first importing the `com.google.cloud:libraries-bom` 
-in the `dependencyManagement` section of your `pom.xml`:
-
-```xml
-  <dependencyManagement>
-    <dependencies>
-      <dependency>
-        <groupId>com.google.cloud</groupId>
-        <artifactId>libraries-bom</artifactId>
-        <version>16.2.0</version>
-        <type>pom</type>
-        <scope>import</scope>
-       </dependency>
-     </dependencies>
-  </dependencyManagement>
-```
-
-Then you add the individual dependencies you need without version numbers to the `dependencies` section:
 ```xml
 <dependency>
   <groupId>com.google.oauth-client</groupId>
   <artifactId>google-oauth-client</artifactId>
+  <version>1.31.2</version>
 </dependency>
 ```
 
