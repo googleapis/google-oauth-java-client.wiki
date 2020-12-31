@@ -15,7 +15,7 @@ Add the individual dependencies you need to the `dependencies` section of your `
 </dependency>
 ```
 
-On Android, you may need to explicitly exclude unused dependencies:
+On Android, you might need to explicitly exclude unused dependencies:
 ```xml
 <dependency>
   <groupId>com.google.oauth-client</groupId>
